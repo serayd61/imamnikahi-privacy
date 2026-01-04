@@ -1,0 +1,20 @@
+{
+  "version": 2,
+  "name": "imamnikahi-privacy",
+  "builds": [
+    {
+      "src": "*.html",
+      "use": "@vercel/static"
+    }
+  ],
+  "routes": [
+    {
+      "src": "/en",
+      "dest": "/en.html"
+    },
+    {
+      "src": "/",
+      "dest": "/index.html"
+    }
+  ]
+}
